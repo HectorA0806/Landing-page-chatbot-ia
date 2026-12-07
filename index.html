@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nome da Oferta | Sua Marca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabeçalho Limpo -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">SuaMarca</a>
+      <nav>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn-nav">Começar agora</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero) -->
+  <section class="hero">
+    <div class="container hero-content reveal">
+      <span class="tag">Solução Direta ao Ponto</span>
+      <h1>Transforme seus resultados com uma experiência simples e eficiente</h1>
+      <p>Explicação curta focada no ganho real do seu cliente, sem enrolação e com design pensado para converter.</p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn-primario">Garantir minha vaga</a>
+        <a href="#beneficios" class="btn-secundario">Conhecer detalhes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Benefícios (Cards com Hover) -->
+  <section id="beneficios" class="secao-clara">
+    <div class="container">
+      <div class="secao-header reveal">
+        <h2>Por que escolher nossa solução</h2>
+        <p>Tudo o que você precisa organizado de forma clara.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal delay-1">
+          <h3>Rápido e Intuitivo</h3>
+          <p>Implementação direta para você economizar tempo desde o primeiro dia de uso.</p>
+        </div>
+        <div class="card reveal delay-2">
+          <h3>Suporte Inteligente</h3>
+          <p>Conte com nosso assistente virtual 24 horas para tirar dúvidas na hora.</p>
+        </div>
+        <div class="card reveal delay-3">
+          <h3>Foco em Resultado</h3>
+          <p>Estrutura validada para transformar visitantes em clientes satisfeitos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Depoimentos -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="secao-header reveal">
+        <h2>Quem já usa recomenda</h2>
+      </div>
+      <div class="card depoimento-card reveal">
+        <p class="citacao">"Resultado real que tive usando esse produto/serviço. Atendimento impecável e muito fácil de usar."</p>
+        <span class="autor">— Nome do Cliente</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Final (Formulário de Conversão) -->
+  <section id="contato" class="secao-cta">
+    <div class="container cta-box reveal">
+      <h2>Pronto para dar o próximo passo?</h2>
+      <p>Preencha seus dados abaixo para receber acesso imediato.</p>
+      <form class="form-cta" id="lead-form">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu melhor e-mail" required>
+        <button type="submit" class="btn-primario">Garantir minha vaga</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Sua Marca. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       WIDGET DO CHATBOT (GATINHO IA)
+       ========================================== -->
+  <div id="chatbot-container">
+    <div id="chat-window" class="hidden">
+      <div class="chat-header">
+        <div class="chat-title">
+          <img src="gato-bot.png" alt="Assistente Virtual">
+          <span>Assistente IA</span>
+        </div>
+        <button id="close-chat" aria-label="Fechar chat">✕</button>
+      </div>
+
+      <div id="chat-messages">
+        <div class="message bot">Olá! Sou seu assistente virtual. Como posso ajudar você hoje?</div>
+      </div>
+
+      <form id="chat-form">
+        <input type="text" id="chat-input" placeholder="Digite sua mensagem..." autocomplete="off" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <button id="chat-toggle" aria-label="Abrir chat">
+      <img src="gato-bot.png" alt="Abrir chat">
+    </button>
+  </div>
+
+  <!-- Link exato para o seu arquivo JavaScript -->
+  <script src="scripts.js"></script>
+</body>
+</html>
